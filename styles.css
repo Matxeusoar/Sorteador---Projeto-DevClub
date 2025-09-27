@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    background-color: #000000;
+    font-family: "Lato", sans-serif;    
+}
+
+body {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+img {
+    width: 180px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 50px;
+    color: #D3AF37;
+}
+
+p {
+    font-size: 25px;
+    color: #f0f0f0f0;
+}
+
+button {
+    background-color: rgb(202, 233, 129);
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 20px;
+    margin-top: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.mat-aprend {
+    font-size: 10px;
+    margin-bottom: 35px;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.container-input {
+    text-align: center;
+    width: 50%;
+    align-items: center;
+}
+
+.input-min,
+.input-max {
+    background-color: #747474c4;
+    font-size: 20px;
+    
+    color: rgb(255, 255, 255);
+    border-radius: 8px;
+    outline: none;
+    text-align: center;
+   padding: 8px 15px;
+}
+
+::placeholder {
+    color:rgb(239, 240, 238)
+}
+
+input[type=number]::-webkit-inner-spin-button { 
+    -webkit-appearance: none; 
+}
